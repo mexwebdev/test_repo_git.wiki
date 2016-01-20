@@ -1,4 +1,4 @@
-imagen:
+image:
 
 ![Alt Text](2712383.jpg)
 
